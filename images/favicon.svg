@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="North Shore Homeworks">
+  <rect width="64" height="64" rx="12" fill="#0d3b66"/>
+  <path d="M12 34 L32 16 L52 34" fill="none" stroke="#f4f7fb" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="22" y="34" width="20" height="16" fill="#e85d04"/>
+</svg>
