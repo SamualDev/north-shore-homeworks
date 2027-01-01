@@ -39,17 +39,5 @@ This site was checked against WCAG 2.2 Level AAA.
 
 Re-run the same checks after you change colors, copy, or scripts.
 
-## Put this site on GitHub Pages by itself
 
-1. Create a new GitHub repository.
-2. Copy **the contents of this folder** into the root of that repository. `index.html` should sit at the top level, not inside another folder.
-3. Push to the `main` branch.
-4. In the repository, open **Settings → Pages**.
-5. Set **Source** to **Deploy from a branch**, then choose `main` and `/ (root)`.
-6. After GitHub finishes publishing, the site will be at:
 
-```
-https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/
-```
-
-The footer link back to the portfolio is a placeholder: `https://samual-moore-portfolio.example`. Replace it with the real portfolio URL when you have one.
